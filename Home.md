@@ -3,8 +3,7 @@
 ![](https://cf.shopee.com.my/file/4cb423c87c13eb3d87702b7204a4eac3) 
 
 
-## Ambu bag – a.k.a Bag valve mask, self-inflating bag, self-expanding bag 
-[ref: wikipedia- https://en.wikipedia.org/wiki/Bag_valve_mask]
+## Ambu bag – a.k.a Bag valve mask, self-inflating bag, self-expanding bag.
 
 **Introduction:**
 *Developer: German engineer Holger Hesse and Henning Ruben [1953].
