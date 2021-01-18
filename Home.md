@@ -1,16 +1,15 @@
 # Automatic Ambu Bag
 
 ![](https://cf.shopee.com.my/file/4cb423c87c13eb3d87702b7204a4eac3) 
-**AMBU BAG**
 
 
 ## Ambu bag – a.k.a Bag valve mask, self-inflating bag, self-expanding bag 
 [ref: wikipedia- https://en.wikipedia.org/wiki/Bag_valve_mask]
 
 **Introduction:**
-•Developer: German engineer Holger Hesse and Henning Ruben [1953]
-•Principles: self-inflating and non-emergency applications i.e., to ventilate patients during anesthesia. 
-•Use: [called bagging] during respiratory failure or respiratory arrest.
+* •Developer: German engineer Holger Hesse and Henning Ruben [1953].
+* •Principles: self-inflating and non-emergency applications i.e., to ventilate patients during anesthesia.
+* •Use: [called bagging] during respiratory failure or respiratory arrest.
 
 
 **Basics:**
