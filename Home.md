@@ -7,19 +7,19 @@
 [ref: wikipedia- https://en.wikipedia.org/wiki/Bag_valve_mask]
 
 **Introduction:**
-* •Developer: German engineer Holger Hesse and Henning Ruben [1953].
-* •Principles: self-inflating and non-emergency applications i.e., to ventilate patients during anesthesia.
-* •Use: [called bagging] during respiratory failure or respiratory arrest.
+*Developer: German engineer Holger Hesse and Henning Ruben [1953].
+*Principles: self-inflating and non-emergency applications i.e., to ventilate patients during anesthesia.
+*Use: [called bagging] during respiratory failure or respiratory arrest.
 
 
 **Basics:**
-•AMBU is an abbreviation for Artificial Manual Breathing Unit.
-•Resuscitation is a process to give artificial ventilation. [via ambu bag, or mouth to mouth]
-•It is a manual resuscitator [ device which uses positive pressure to inflate the lungs for an unconscious person who is not breathing, to keep them alive]
-•It force-feeds air into lungs to inflate to keep person alive.
-•Does not require oxygen cylinders all the time. Can also work on air.
-•Used by trained professionals
-•Available in different sizes; from adults to infants.
+* AMBU is an abbreviation for Artificial Manual Breathing Unit.
+* Resuscitation is a process to give artificial ventilation. [via ambu bag, or mouth to mouth]
+* It is a manual resuscitator [ device which uses positive pressure to inflate the lungs for an unconscious person who is not breathing, to keep them alive]
+* It force-feeds air into lungs to inflate to keep person alive.
+*Does not require oxygen cylinders all the time. Can also work on air.
+* Used by trained professionals
+* Available in different sizes; from adults to infants.
 
 **Parts:**
 1.Mask
