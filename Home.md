@@ -34,8 +34,8 @@
 
 **Valve:**
 * Present at both the ends of the bag.
-1. Inlet valve- it is a one-way valve. The air/ oxygen 
-•Has two options:
+1. Inlet valve- it is a one-way valve. The oxygen/ air entering the bag cannot exit through the same valve. 
+It has two options:
 * Oxygen inlet or tubing – to supply 100% oxygen from oxygen cylinder through a tube
 * Air inlet – to supply air which has 21% oxygen [room conditions]
 It can also be covered by an additional reservoir to provide 100% oxygen.
