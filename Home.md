@@ -16,7 +16,7 @@
 * Resuscitation is a process to give artificial ventilation. [via ambu bag, or mouth to mouth]
 * It is a manual resuscitator [ device which uses positive pressure to inflate the lungs for an unconscious person who is not breathing, to keep them alive]
 * It force-feeds air into lungs to inflate to keep person alive.
-*Does not require oxygen cylinders all the time. Can also work on air.
+* Does not require oxygen cylinders all the time. Can also work on air.
 * Used by trained professionals
 * Available in different sizes; from adults to infants.
 
