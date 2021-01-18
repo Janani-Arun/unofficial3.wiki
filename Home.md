@@ -22,9 +22,9 @@
 * Available in different sizes; from adults to infants.
 
 **Parts:**
-1.Mask
-2.Filter and valve
-3.Bag element
+1. Mask
+2. Filter and valve
+3. Bag element
 
 **Mask:**
 * To seal over the patients face
